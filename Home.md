@@ -24,6 +24,6 @@ HoYo Code Sender Discord Bot is a tool that automatically fetches and sends rede
 ## Need Help?
 
 If you can't find what you're looking for in this wiki, you can:
-- Join our [Discord support server](https://discord.gg/hoyo-code)
+- Join our [Discord support server](https://dsc.gg/chiraitori-support)
 - Create an issue on our [GitHub repository](https://github.com/chiraitori/HoYo_Code_Sender_Discord_Bot/issues)
 - Contact us via email at [mail@chiraitori.io.vn](mailto:mail@chiraitori.io.vn)

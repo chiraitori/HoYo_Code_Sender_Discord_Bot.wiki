@@ -76,7 +76,7 @@ All submissions will be reviewed by the project maintainers:
 
 ## Community
 
-Join our [Discord support server](https://discord.gg/hoyo-code) to discuss development, get help, or share ideas.
+Join our [Discord support server](https://dsc.gg/chiraitori-support) to discuss development, get help, or share ideas.
 
 ## License
 
