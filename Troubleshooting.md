@@ -64,3 +64,11 @@ If you're still experiencing issues:
 1. Join our [Discord support server](https://dsc.gg/chiraitori-support)
 2. Create an issue on our [GitHub repository](https://github.com/chiraitori/HoYo_Code_Sender_Discord_Bot/issues)
 3. Email us at [mail@chiraitori.io.vn](mailto:mail@chiraitori.io.vn)
+
+## Security Issues
+
+**IMPORTANT:** If you believe you've found a security vulnerability, please DO NOT report it as a public issue. Instead:
+
+1. Read our [Security Policy](https://github.com/chiraitori/HoYo_Code_Sender_Discord_Bot/blob/main/SECURITY.md)
+2. Report security vulnerabilities to [mail@chiraitori.io.vn](mailto:mail@chiraitori.io.vn)
+3. Or contact the bot owner privately through our Discord server
